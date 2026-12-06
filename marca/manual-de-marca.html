@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de identidad visual · Dra. Karina Castillo · Ginecología</title>
+<link rel="stylesheet" href="tokens/tokens.css">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font-family:var(--fuente-texto);color:var(--color-texto);line-height:1.45;background:#efe6ea;font-size:10.5pt}
+.page{width:210mm;min-height:297mm;margin:0 auto 8mm;background:#fff;padding:16mm 16mm 14mm;position:relative;overflow:hidden;break-after:page}
+@media print{body{background:#fff}.page{margin:0}}
+.pg{position:absolute;bottom:7mm;left:16mm;right:16mm;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--color-texto-suave);border-top:1px solid var(--color-borde);padding-top:2mm}
+h1,h2,h3{font-family:var(--fuente-titulo);font-weight:400;color:var(--color-ciruela);letter-spacing:-.02em;margin:0}
+h2{font-size:24pt;line-height:1.05;margin-bottom:1.5mm}
+h2 .n{color:var(--color-rosa);margin-right:2mm}
+h3{font-size:14pt;margin:6mm 0 1mm}
+.rule{display:block;width:18mm;height:.7mm;border-radius:1mm;background:var(--gradiente-linea);margin:3mm 0 4mm}
+p{margin:0 0 2.5mm}.lead2{color:var(--color-texto-suave);font-size:9.5pt;margin-bottom:2.5mm}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:7.6pt;color:var(--color-vino);background:#fbe6ef;padding:.4mm 1.2mm;border-radius:1mm;word-break:break-all}
+ul{margin:0 0 3mm;padding-left:5mm}li{margin-bottom:1mm}
+.note{background:#fff6f9;border-left:1.2mm solid var(--color-rosa);border-radius:2.5mm;padding:2.5mm 4mm;font-size:9.3pt;margin:3mm 0}
+.note b{color:var(--color-vino)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+.card{background:#fff;border:1px solid var(--color-borde);border-radius:4mm;padding:4mm;box-shadow:var(--sombra-tarjeta)}
+.soft{background:var(--gradiente-fondo)}
+/* Portada */
+.cover{background:var(--gradiente-fondo);display:flex;flex-direction:column}
+.cover .leaves{position:absolute;right:-6mm;top:6mm;width:52mm;opacity:.85}
+.cover .leaves2{position:absolute;left:-10mm;bottom:30mm;width:40mm;opacity:.5;transform:scaleX(-1) rotate(-12deg)}
+.cover .logo{width:95mm;margin-top:14mm}
+.cover h1{font-size:40pt;line-height:1;margin-top:42mm}
+.cover .tag{font-family:var(--fuente-titulo);font-size:20pt;margin-top:3mm}
+.gtext{color:#c43a6c;background:var(--gradiente-frase);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;display:inline-block}
+@media print{.gtext{background:none;-webkit-text-fill-color:#c43a6c}}
+.cover .sub{font-size:12pt;margin-top:6mm;max-width:130mm}
+.cover .meta{margin-top:auto;font-size:9pt;color:var(--color-texto-suave)}
+/* Colores */
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:2.6mm;margin-bottom:2mm}
+.sw{border:1px solid var(--color-borde);border-radius:3mm;overflow:hidden;background:#fff;break-inside:avoid}
+.chip-c{height:17mm;display:flex;align-items:flex-end;padding:1.6mm 2mm;font-weight:800;font-size:8pt}
+.sw-b{padding:1.8mm 2mm 2.2mm;display:flex;flex-direction:column;gap:.5mm;font-size:6.9pt;line-height:1.3}
+.sw-b b{font-size:8.6pt;color:var(--color-ciruela)}.sw-b .u{color:var(--color-texto);margin-top:.6mm}.sw-b .ct{color:var(--color-texto-suave);margin-top:.6mm}
+.ratio{display:flex;height:9mm;border-radius:2mm;overflow:hidden;margin:2mm 0 1mm}
+.ratio span{display:flex;align-items:center;justify-content:center;font-size:7.5pt;font-weight:700}
+.gr{display:grid;grid-template-columns:52mm 1fr;gap:5mm;align-items:center;margin-bottom:4mm}
+.gr-s{height:16mm;border-radius:4mm;border:1px solid var(--color-borde)}
+.gr p{margin:.5mm 0 1mm;font-size:9.3pt}
+/* Logo */
+.logo-box{border-radius:4mm;display:flex;align-items:center;justify-content:center;height:40mm;border:1px solid var(--color-borde)}
+.logo-box img{max-width:80%;max-height:24mm}
+.cap{font-size:8.5pt;color:var(--color-texto-suave);margin-top:1.5mm}
+.clear{position:relative;display:inline-block;padding:7mm;border:1px dashed var(--color-rosa);border-radius:2mm;background:repeating-linear-gradient(45deg,#fff,#fff 2mm,#fdf0f5 2mm,#fdf0f5 4mm)}
+.clear img{display:block;width:80mm;background:#fff}
+.dont{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm}
+.dont div{overflow:hidden;border:1px solid var(--color-borde);border-radius:3mm;padding:2.5mm;text-align:center;font-size:7.8pt;position:relative}
+.dont img{width:100%;height:12mm;object-fit:contain;margin-bottom:1.5mm}
+.dont div::after{content:"✕";position:absolute;top:1mm;right:2mm;color:var(--color-rosa);font-weight:800}
+/* Tipografía */
+.spec{border:1px solid var(--color-borde);border-radius:4mm;padding:4mm 5mm;margin-bottom:4mm}
+.spec .big{font-size:30pt;line-height:1.05;color:var(--color-ciruela)}
+.spec .abc{font-size:11pt;color:var(--color-texto-suave);margin-top:1.5mm;word-break:break-all}
+table{width:100%;border-collapse:collapse;font-size:8.6pt}
+th{background:#fbe6ef;color:var(--color-ciruela);text-align:left;font-weight:800}
+th,td{padding:1.6mm 2mm;border-bottom:1px solid #f4dbe6;vertical-align:top}
+/* Componentes */
+.btn{display:inline-flex;align-items:center;gap:2mm;font:700 10pt var(--fuente-texto);border-radius:999px;padding:2.6mm 5.5mm;text-decoration:none}
+.btn.p{background:var(--gradiente-boton);color:#fff;box-shadow:var(--sombra-boton)}
+.btn.s{border:.4mm solid var(--color-rosa);color:var(--color-vino);background:#fff}
+.lnk{color:var(--color-vino);font-weight:700;text-decoration:underline;text-underline-offset:1mm}
+.opt{display:inline-flex;gap:1.2mm}.opt span{width:9mm;height:9mm;border-radius:3mm;border:.4mm solid #ebc3d5;display:inline-flex;align-items:center;justify-content:center;font-weight:700;background:#fff}
+.opt span.on{background:var(--gradiente-boton);color:#fff;border-color:transparent;box-shadow:0 1mm 3mm rgba(150,40,100,.28)}
+.field{border:.4mm solid #ebc3d5;border-radius:3.5mm;padding:2.2mm 3mm;background:#fff;color:#b58aa6}
+.field.focus{border-color:var(--color-rosa);box-shadow:var(--sombra-foco);color:var(--color-texto)}
+.pill{display:inline-block;font-size:8pt;font-weight:700;padding:.8mm 2.4mm;border-radius:999px;background:#fbe6ef;color:var(--color-texto-suave);margin:0 1mm 1mm 0}
+.pill.on{background:#fff;color:var(--color-vino);border:.4mm solid var(--color-rosa)}
+.band{background:#fff6f9;border-left:1.2mm solid var(--color-rosa);border-radius:2.5mm;padding:2.5mm 3.5mm}
+.err{background:#fff0f5;border:.4mm solid var(--color-rosa);border-left-width:1.6mm;border-radius:3.5mm;padding:2.5mm 3.5mm;color:var(--color-vino);font-weight:700}
+.gauge{display:flex;height:3.6mm;gap:.5mm;margin:9mm 0 1mm;position:relative}
+.gauge span{display:block}.gauge span:first-child{border-radius:999px 0 0 999px}.gauge span:nth-child(5){border-radius:0 999px 999px 0}
+.gauge i{position:absolute;top:-7.5mm;transform:translateX(-50%);background:var(--color-ciruela);color:#fff;font:700 8pt var(--fuente-texto);font-style:normal;border-radius:1.6mm;padding:.3mm 1.6mm}
+.comp{display:grid;grid-template-columns:38mm 1fr;gap:3mm 5mm;align-items:center;margin-bottom:3.5mm}
+.comp .k{font-weight:800;color:var(--color-ciruela);font-size:9pt}.comp .d{font-size:8pt;color:var(--color-texto-suave);margin-top:1mm}
+.do{border-top:1.2mm solid #78a8a0}.dn{border-top:1.2mm solid var(--color-rosa)}
+.do h4,.dn h4{margin:0 0 1.5mm;font-size:10pt}.do h4{color:#3f7f75}.dn h4{color:var(--color-vino)}
+.tree{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:7.4pt;background:#fffafc;border:1px solid var(--color-borde);border-radius:3mm;padding:3mm 4mm;white-space:pre;line-height:1.5}
+</style></head><body>
+
+<!-- PORTADA -->
+<section class="page cover">
+  <img src="graficos/hojas-lavanda.svg" class="leaves" alt="">
+  <img src="graficos/hojas-lavanda.svg" class="leaves2" alt="">
+  <img src="logo/logo-kc-transparente.png" class="logo" alt="Dra. Karina Castillo · Ginecología">
+  <h1>Manual de identidad<br>visual</h1>
+  <p class="tag gtext">Tu dolor merece ser entendido.</p>
+  <p class="sub">Colores, tipografías, logo, elementos gráficos, componentes y tono de voz de la marca, tal como se aplicaron en la app del Inventario de Sensibilización Central. Para usar en nuevos diseños.</p>
+  <p class="meta">Versión 1.0 · Diciembre 2026<br>Basado en la pieza gráfica original «Tu dolor merece ser entendido» y en la app del cuestionario CSI.</p>
+</section>
+
+<!-- 1. ESENCIA -->
+<section class="page">
+  <h2><span class="n">1</span>Esencia de la marca</h2><span class="rule"></span>
+  <div class="card soft" style="padding:7mm 6mm;margin-bottom:5mm">
+    <p style="font-family:var(--fuente-titulo);font-size:26pt;line-height:1.05;color:var(--color-ciruela);margin:0">Tu dolor</p>
+    <p class="gtext" style="font-family:var(--fuente-titulo);font-size:26pt;line-height:1.05;margin:0">merece ser entendido.</p>
+    <p style="margin-top:3mm;font-size:10pt">Frase central de la marca. Valida el dolor de la paciente y transmite la promesa: escuchar, comprender y evaluar con cuidado.</p>
+  </div>
+  <h3>Pilares</h3>
+  <p class="lead2">Tomados de la pieza original. Úselos como mensajes de apoyo o como íconos con texto.</p>
+  <div class="cols3">
+    <div class="card"><b style="color:var(--color-rosa-logo)">Atención personalizada</b><p style="font-size:9pt;margin-top:1mm">Cada paciente es escuchada en su historia y sus síntomas.</p></div>
+    <div class="card"><b style="color:var(--color-lavanda)">Enfoque integral</b><p style="font-size:9pt;margin-top:1mm">El dolor se mira en conjunto: cuerpo, ánimo, sueño y vida diaria.</p></div>
+    <div class="card"><b style="color:var(--color-rosa-logo)">Salud femenina</b><p style="font-size:9pt;margin-top:1mm">Ginecología con foco en dolor pélvico y endometriosis.</p></div>
+  </div>
+  <h3>Personalidad</h3>
+  <table><tr><th>La marca es…</th><th>Y no es…</th><th>Cómo se ve</th></tr>
+  <tr><td><b>Cercana y empática</b></td><td>Fría ni distante</td><td>Rosas suaves, curvas, formas redondeadas, trato amable.</td></tr>
+  <tr><td><b>Profesional y confiable</b></td><td>Infantil ni recargada</td><td>Ciruela profundo en títulos, serif elegante, mucho espacio en blanco.</td></tr>
+  <tr><td><b>Femenina y serena</b></td><td>Estridente ni alarmista</td><td>Hojas lavanda, degradados suaves, sin rojos de alerta.</td></tr>
+  <tr><td><b>Clara</b></td><td>Técnica ni confusa</td><td>Frases cortas, jerarquía evidente, un llamado a la acción por pantalla.</td></tr>
+  </table>
+  <div class="pg"><span>Manual de identidad visual · Dra. Karina Castillo · Ginecología</span><span>1 · Esencia</span></div>
+</section>
+
+<!-- 2. LOGO -->
+<section class="page">
+  <h2><span class="n">2</span>Logo</h2><span class="rule"></span>
+  <p>El logo combina el <b>monograma KC</b> (K en petróleo y rosa, C en salvia con un detalle rosa) con el nombre <b>«Dra. Karina Castillo»</b> en letra manuscrita petróleo y <b>«GINECOLOGÍA»</b> en mayúsculas espaciadas vino.</p>
+  <div class="cols">
+    <div><div class="logo-box" style="background:#fff"><img src="logo/logo-kc-transparente.png" alt=""></div><p class="cap"><b>Versión principal</b> sobre blanco.</p></div>
+    <div><div class="logo-box" style="background:var(--gradiente-fondo)"><img src="logo/logo-kc-transparente.png" alt=""></div><p class="cap"><b>Sobre rosa</b> niebla o pétalo.</p></div>
+    <div><div class="logo-box" style="background:#fff"><img src="logo/monograma-kc-transparente.png" alt="" style="max-height:28mm"></div><p class="cap"><b>Monograma KC</b>: solo para espacios pequeños (ícono, avatar, sello).</p></div>
+    <div><div class="logo-box" style="background:#fff"><img src="logo/icono-app-512.png" alt="" style="max-height:30mm;border-radius:6mm"></div><p class="cap"><b>Ícono de app</b>: monograma sobre fondo rosa.</p></div>
+  </div>
+  <h3>Área de protección y tamaño mínimo</h3>
+  <div class="cols" style="align-items:center">
+    <div class="clear"><img src="logo/logo-kc-transparente.png" alt=""></div>
+    <ul style="font-size:9.5pt"><li>Deje libre alrededor del logo al menos <b>la mitad de su altura</b> (zona rayada).</li>
+    <li>Ancho mínimo: <b>140 px</b> en pantalla y <b>35 mm</b> impreso. Más chico, use el monograma.</li>
+    <li>Fondos recomendados: <b>blanco</b>, <b>rosa niebla</b> o <b>rosa pétalo</b>.</li></ul>
+  </div>
+  <h3>Usos incorrectos</h3>
+  <div class="dont">
+    <div><img src="logo/logo-kc-transparente.png" style="transform:scaleX(1.5)" alt="">No deformar</div>
+    <div><img src="logo/logo-kc-transparente.png" style="filter:hue-rotate(140deg)" alt="">No cambiar colores</div>
+    <div><img src="logo/logo-kc-transparente.png" style="transform:rotate(-12deg)" alt="">No rotar</div>
+    <div style="background:#381048"><img src="logo/logo-kc-transparente.png" alt=""><span style="color:#fff">No sobre fondos oscuros</span></div>
+  </div>
+  <p style="font-size:9pt;margin-top:3mm">Tampoco: agregar sombras o contornos, ponerlo sobre fotos recargadas, ni reescribir el nombre con otra letra manuscrita (use siempre el archivo del logo).</p>
+  <div class="note"><b>Calidad del archivo:</b> el logo de este paquete fue extraído de la pieza gráfica (una imagen comprimida). Sirve bien en pantalla y en impresiones pequeñas. Para afiches, pendones o imprenta, pida a quien diseñó la marca el <b>archivo original vectorial</b> (SVG, AI o PDF) y una <b>versión en negativo</b> (blanca) para fondos oscuros.</div>
+  <div class="pg"><span>Manual de identidad visual · Dra. Karina Castillo · Ginecología</span><span>2 · Logo</span></div>
+</section>
+
+<!-- 3. COLORES -->
+<section class="page">
+  <h2><span class="n">3</span>Colores</h2><span class="rule"></span>
+  <p style="font-size:9.3pt">Medidos directamente sobre la pieza gráfica original. El <b>contraste</b> indica si el color sirve para texto (norma WCAG: <b>AA</b> desde 4,5:1; títulos grandes desde 3:1).</p>
+  <h3>Principales</h3><p class='lead2'>Los que definen la marca. Úselos en títulos, textos y acciones.</p><div class='grid'><div class="sw"><div class="chip-c" style="background:#381048;color:#fff">Ciruela</div>
+<div class="sw-b"><b>#381048</b><span>RGB 56 · 16 · 72</span><span>CMYK 22 · 78 · 0 · 72</span>
+<span class="u">Títulos principales. Origen: «Tu dolor».</span>
+<span class="ct">Sobre blanco: <b>15.72:1</b> AAA · texto<br>Sobre rosa niebla: <b>13.06:1</b> AAA · texto</span></div></div><div class="sw"><div class="chip-c" style="background:#401048;color:#fff">Ciruela texto</div>
+<div class="sw-b"><b>#401048</b><span>RGB 64 · 16 · 72</span><span>CMYK 11 · 78 · 0 · 72</span>
+<span class="u">Texto de lectura.</span>
+<span class="ct">Sobre blanco: <b>15.15:1</b> AAA · texto<br>Sobre rosa niebla: <b>12.59:1</b> AAA · texto</span></div></div><div class="sw"><div class="chip-c" style="background:#d23c72;color:#fff">Rosa</div>
+<div class="sw-b"><b>#D23C72</b><span>RGB 210 · 60 · 114</span><span>CMYK 0 · 71 · 46 · 18</span>
+<span class="u">Frase destacada, acentos, bordes activos. Origen: «merece ser».</span>
+<span class="ct">Sobre blanco: <b>4.54:1</b> AA · texto<br>Sobre rosa niebla: <b>3.77:1</b> solo títulos grandes</span></div></div><div class="sw"><div class="chip-c" style="background:#ae2a60;color:#fff">Rosa profundo</div>
+<div class="sw-b"><b>#AE2A60</b><span>RGB 174 · 42 · 96</span><span>CMYK 0 · 76 · 45 · 32</span>
+<span class="u">Cifras destacadas, final del degradado. Origen: «entendido».</span>
+<span class="ct">Sobre blanco: <b>6.36:1</b> AA · texto<br>Sobre rosa niebla: <b>5.29:1</b> AA · texto</span></div></div><div class="sw"><div class="chip-c" style="background:#980848;color:#fff">Vino</div>
+<div class="sw-b"><b>#980848</b><span>RGB 152 · 8 · 72</span><span>CMYK 0 · 95 · 53 · 40</span>
+<span class="u">Palabras clave y enlaces. Origen: «evaluación adecuada».</span>
+<span class="ct">Sobre blanco: <b>8.52:1</b> AAA · texto<br>Sobre rosa niebla: <b>7.08:1</b> AAA · texto</span></div></div></div><h3>Del logo</h3><p class='lead2'>Pertenecen al logo. Úselos con moderación, como apoyo.</p><div class='grid'><div class="sw"><div class="chip-c" style="background:#103848;color:#fff">Petróleo</div>
+<div class="sw-b"><b>#103848</b><span>RGB 16 · 56 · 72</span><span>CMYK 78 · 22 · 0 · 72</span>
+<span class="u">Nombre «Dra. Karina Castillo» y la K del logo.</span>
+<span class="ct">Sobre blanco: <b>12.49:1</b> AAA · texto<br>Sobre rosa niebla: <b>10.38:1</b> AAA · texto</span></div></div><div class="sw"><div class="chip-c" style="background:#78a8a0;color:#fff">Salvia</div>
+<div class="sw-b"><b>#78A8A0</b><span>RGB 120 · 168 · 160</span><span>CMYK 29 · 0 · 5 · 34</span>
+<span class="u">La C del logo.</span>
+<span class="ct">Sobre blanco: <b>2.66:1</b> solo decorativo<br>Sobre rosa niebla: <b>2.21:1</b> solo decorativo</span></div></div><div class="sw"><div class="chip-c" style="background:#de5a8e;color:#fff">Rosa logo</div>
+<div class="sw-b"><b>#DE5A8E</b><span>RGB 222 · 90 · 142</span><span>CMYK 0 · 59 · 36 · 13</span>
+<span class="u">Barra rosa del logo, íconos.</span>
+<span class="ct">Sobre blanco: <b>3.52:1</b> solo títulos grandes<br>Sobre rosa niebla: <b>2.93:1</b> solo decorativo</span></div></div><div class="sw"><div class="chip-c" style="background:#700840;color:#fff">Vino oscuro</div>
+<div class="sw-b"><b>#700840</b><span>RGB 112 · 8 · 64</span><span>CMYK 0 · 93 · 43 · 56</span>
+<span class="u">«GINECOLOGÍA» en el logo.</span>
+<span class="ct">Sobre blanco: <b>11.68:1</b> AAA · texto<br>Sobre rosa niebla: <b>9.71:1</b> AAA · texto</span></div></div><div class="sw"><div class="chip-c" style="background:#a05b97;color:#fff">Lavanda</div>
+<div class="sw-b"><b>#A05B97</b><span>RGB 160 · 91 · 151</span><span>CMYK 0 · 43 · 6 · 37</span>
+<span class="u">Íconos secundarios y hojas.</span>
+<span class="ct">Sobre blanco: <b>4.73:1</b> AA · texto<br>Sobre rosa niebla: <b>3.93:1</b> solo títulos grandes</span></div></div></div>
+  <div class="note"><b>Cuidado con el rosa:</b> el rosa <code>#D23C72</code> llega justo al mínimo para texto sobre blanco y no lo alcanza sobre el fondo rosa. Úselo en títulos grandes, acentos y botones; para palabras destacadas en texto, prefiera <b>vino</b> o <b>rosa profundo</b>. La <b>salvia</b> y el <b>rosa logo</b> no sirven para texto.</div>
+  <div class="pg"><span>Manual de identidad visual · Dra. Karina Castillo · Ginecología</span><span>3 · Colores</span></div>
+</section>
+
+<section class="page">
+  <h2><span class="n">3</span>Colores (continuación)</h2><span class="rule"></span>
+  <h3>Fondos y apoyo</h3><p class='lead2'>Superficies amplias y detalles suaves.</p><div class='grid'><div class="sw"><div class="chip-c" style="background:#fce4ec;color:#401048">Rosa niebla</div>
+<div class="sw-b"><b>#FCE4EC</b><span>RGB 252 · 228 · 236</span><span>CMYK 0 · 10 · 6 · 1</span>
+<span class="u">Fondo principal (parte superior).</span>
+<span class="ct">Sobre blanco: <b>1.20:1</b> solo decorativo<br>Sobre rosa niebla: <b>1.00:1</b> solo decorativo</span></div></div><div class="sw"><div class="chip-c" style="background:#facedf;color:#401048">Rosa pétalo</div>
+<div class="sw-b"><b>#FACEDF</b><span>RGB 250 · 206 · 223</span><span>CMYK 0 · 18 · 11 · 2</span>
+<span class="u">Fondo principal (parte inferior).</span>
+<span class="ct">Sobre blanco: <b>1.40:1</b> solo decorativo<br>Sobre rosa niebla: <b>1.17:1</b> solo decorativo</span></div></div><div class="sw"><div class="chip-c" style="background:#f2cfdf;color:#401048">Borde</div>
+<div class="sw-b"><b>#F2CFDF</b><span>RGB 242 · 207 · 223</span><span>CMYK 0 · 14 · 8 · 5</span>
+<span class="u">Bordes de tarjetas y separadores.</span>
+<span class="ct">Sobre blanco: <b>1.42:1</b> solo decorativo<br>Sobre rosa niebla: <b>1.18:1</b> solo decorativo</span></div></div><div class="sw"><div class="chip-c" style="background:#6e4a6c;color:#fff">Ciruela suave</div>
+<div class="sw-b"><b>#6E4A6C</b><span>RGB 110 · 74 · 108</span><span>CMYK 0 · 33 · 2 · 57</span>
+<span class="u">Textos secundarios, notas, fechas.</span>
+<span class="ct">Sobre blanco: <b>7.35:1</b> AAA · texto<br>Sobre rosa niebla: <b>6.10:1</b> AA · texto</span></div></div><div class="sw"><div class="chip-c" style="background:#ffffff;border:1px solid #f0c6d8;color:#401048">Blanco</div>
+<div class="sw-b"><b>#FFFFFF</b><span>RGB 255 · 255 · 255</span><span>CMYK 0 · 0 · 0 · 0</span>
+<span class="u">Tarjetas sobre el fondo rosa.</span>
+<span class="ct">Sobre blanco: <b>1.00:1</b> solo decorativo<br>Sobre rosa niebla: <b>1.20:1</b> solo decorativo</span></div></div></div><h3>Escala de niveles</h3><p class='lead2'>Del más claro al más intenso. Para gráficos o escalas (por ejemplo, el termómetro del informe).</p><div class='grid'><div class="sw"><div class="chip-c" style="background:#f6d3e1;color:#401048">Nivel 1</div>
+<div class="sw-b"><b>#F6D3E1</b><span>RGB 246 · 211 · 225</span><span>CMYK 0 · 14 · 9 · 4</span>
+<span class="u">Bajo.</span>
+<span class="ct">Sobre blanco: <b>1.37:1</b> solo decorativo<br>Sobre rosa niebla: <b>1.14:1</b> solo decorativo</span></div></div><div class="sw"><div class="chip-c" style="background:#eea3c1;color:#401048">Nivel 2</div>
+<div class="sw-b"><b>#EEA3C1</b><span>RGB 238 · 163 · 193</span><span>CMYK 0 · 32 · 19 · 7</span>
+<span class="u">Leve.</span>
+<span class="ct">Sobre blanco: <b>1.97:1</b> solo decorativo<br>Sobre rosa niebla: <b>1.64:1</b> solo decorativo</span></div></div><div class="sw"><div class="chip-c" style="background:#d23c72;color:#fff">Nivel 3</div>
+<div class="sw-b"><b>#D23C72</b><span>RGB 210 · 60 · 114</span><span>CMYK 0 · 71 · 46 · 18</span>
+<span class="u">Moderado.</span>
+<span class="ct">Sobre blanco: <b>4.54:1</b> AA · texto<br>Sobre rosa niebla: <b>3.77:1</b> solo títulos grandes</span></div></div><div class="sw"><div class="chip-c" style="background:#ae2a60;color:#fff">Nivel 4</div>
+<div class="sw-b"><b>#AE2A60</b><span>RGB 174 · 42 · 96</span><span>CMYK 0 · 76 · 45 · 32</span>
+<span class="u">Alto.</span>
+<span class="ct">Sobre blanco: <b>6.36:1</b> AA · texto<br>Sobre rosa niebla: <b>5.29:1</b> AA · texto</span></div></div><div class="sw"><div class="chip-c" style="background:#700840;color:#fff">Nivel 5</div>
+<div class="sw-b"><b>#700840</b><span>RGB 112 · 8 · 64</span><span>CMYK 0 · 93 · 43 · 56</span>
+<span class="u">Muy alto.</span>
+<span class="ct">Sobre blanco: <b>11.68:1</b> AAA · texto<br>Sobre rosa niebla: <b>9.71:1</b> AAA · texto</span></div></div></div>
+  <h3>Proporción sugerida</h3>
+  <div class="ratio"><span style="flex:60;background:var(--gradiente-fondo);color:#6e4a6c">60 % fondos rosa y blanco</span><span style="flex:25;background:#381048;color:#fff">25 % ciruela</span><span style="flex:10;background:#d23c72;color:#fff">10 % rosas</span><span style="flex:5;background:#980848;color:#fff">5 %</span></div>
+  <p class="lead2">El vino (5 %) se reserva para palabras clave y enlaces. Los colores del logo, solo como apoyo.</p>
+  <div class="note"><b>Impresión:</b> los valores CMYK son una conversión aproximada desde pantalla. Pida a la imprenta una prueba de color antes de un tiraje grande; los rosas suelen imprimirse más apagados.</div>
+  <div class="pg"><span>Manual de identidad visual · Dra. Karina Castillo · Ginecología</span><span>3 · Colores (continuación)</span></div>
+</section>
+
+<!-- 4. DEGRADADOS Y ELEMENTOS -->
+<section class="page">
+  <h2><span class="n">4</span>Degradados y elementos gráficos</h2><span class="rule"></span>
+  <div class="gr"><div class="gr-s" style="background:linear-gradient(105deg, #5a1c5c 0%, #7e2363 38%, #c43a74 76%, #e2508a 100%)"></div><div><b>Botón principal</b><p>Botones de acción (por ejemplo «Agendar evaluación»). Del ciruela al rosa, como el botón de la pieza original.</p><code>linear-gradient(105deg, #5a1c5c 0%, #7e2363 38%, #c43a74 76%, #e2508a 100%)</code></div></div><div class="gr"><div class="gr-s" style="background:linear-gradient(180deg, #fce4ec 0%, #fbd9e6 55%, #facedf 100%)"></div><div><b>Fondo de página</b><p>Fondo vertical suave para páginas, historias y documentos.</p><code>linear-gradient(180deg, #fce4ec 0%, #fbd9e6 55%, #facedf 100%)</code></div></div><div class="gr"><div class="gr-s" style="background:linear-gradient(175deg, #d23c72 0%, #c63c6c 45%, #ae2a60 100%)"></div><div><b>Frase destacada</b><p>Relleno de la frase de marca («Tu dolor merece ser entendido.»).</p><code>linear-gradient(175deg, #d23c72 0%, #c63c6c 45%, #ae2a60 100%)</code></div></div><div class="gr"><div class="gr-s" style="background:linear-gradient(90deg, #e889ad, #f4c2d6)"></div><div><b>Línea decorativa</b><p>Línea corta bajo los títulos (72 px de ancho, 2 px de alto).</p><code>linear-gradient(90deg, #e889ad, #f4c2d6)</code></div></div>
+  <h3>Elementos gráficos</h3>
+  <div class="cols">
+    <div class="card" style="position:relative;min-height:42mm;overflow:hidden"><img src="graficos/hojas-lavanda.svg" alt="" style="position:absolute;right:-3mm;top:-2mm;width:26mm;opacity:.85"><b>Ramas de hojas lavanda</b><p style="font-size:9pt;max-width:55mm;margin-top:1mm">En la esquina superior derecha, con 85 % de opacidad, cortadas por el borde. Opcional: una segunda rama en espejo abajo a la izquierda, con 50 %. Nunca sobre texto.</p></div>
+    <div class="card"><b>Línea decorativa</b><span class="rule" style="margin:3mm 0"></span><p style="font-size:9pt">Corta, bajo el título principal. No la use como separador de ancho completo.</p></div>
+    <div class="card"><b>Tarjetas</b><p style="font-size:9pt;margin-top:1mm">Blancas (o blanco al 82 %) sobre el fondo rosa, esquinas de <b>22 px</b>, borde <code>#F2CFDF</code> y sombra ciruela muy suave. Agrupan contenido.</p></div>
+    <div class="card"><b>Formas redondeadas</b><p style="font-size:9pt;margin-top:1mm">Botones y etiquetas en «píldora» (totalmente redondeados). Campos con esquinas de 14 px. Nada de esquinas rectas.</p></div>
+  </div>
+  <h3>Fotografía (según la pieza original)</h3>
+  <ul style="font-size:9.5pt"><li>Luz cálida y natural; fondo claro, rosado o desenfocado, con flores o plantas.</li>
+  <li>La doctora con bata blanca y prendas en tonos rosa; sonrisa y mirada a cámara, actitud cercana.</li>
+  <li>Encuadre que deje espacio para el texto a un costado.</li></ul>
+  <div class="pg"><span>Manual de identidad visual · Dra. Karina Castillo · Ginecología</span><span>4 · Degradados y elementos</span></div>
+</section>
+
+<!-- 5. TIPOGRAFÍA -->
+<section class="page">
+  <h2><span class="n">5</span>Tipografía</h2><span class="rule"></span>
+  <div class="spec"><div style="font-size:8.5pt;color:var(--color-texto-suave)">TÍTULOS · DM Serif Display · Regular</div>
+    <div class="big" style="font-family:var(--fuente-titulo)">Tu dolor merece ser entendido</div>
+    <div class="abc" style="font-family:var(--fuente-titulo)">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Ññ Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz · áéíóú ¿? ¡! 0123456789</div></div>
+  <div class="spec"><div style="font-size:8.5pt;color:var(--color-texto-suave)">TEXTO · Nunito Sans · Regular 400 · Bold 700 · ExtraBold 800</div>
+    <div style="font-size:16pt;margin-top:1mm"><b>No normalices el dolor.</b> Consulta y da el primer paso hacia una <b style="color:var(--color-vino)">evaluación adecuada</b>.</div>
+    <div class="abc">Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Ññ Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz · áéíóú ¿? ¡! 0123456789</div>
+    <div style="font-size:10pt;margin-top:1mm">Regular 400 · <b style="font-weight:700">Bold 700</b> · <b style="font-weight:800">ExtraBold 800</b></div></div>
+  <h3>Jerarquía</h3>
+  <table><tr><th>Uso</th><th>Fuente</th><th>Tamaño (pantalla · impreso)</th><th>Color</th><th>Detalle</th></tr>
+  <tr><td>Título principal</td><td>DM Serif Display</td><td>32–50 px · 21–40 pt</td><td>Ciruela</td><td>Interlineado 1,0 · espaciado −2,5 %</td></tr>
+  <tr><td>Frase de marca</td><td>DM Serif Display</td><td>22–30 px · 15–20 pt</td><td>Degradado frase</td><td>Bajo el título</td></tr>
+  <tr><td>Título de sección</td><td>DM Serif Display</td><td>20–22 px · 13–14 pt</td><td>Ciruela</td><td>—</td></tr>
+  <tr><td>Texto</td><td>Nunito Sans 400</td><td>16 px · 10–11 pt</td><td>Ciruela texto</td><td>Interlineado 1,45</td></tr>
+  <tr><td>Énfasis</td><td>Nunito Sans 700</td><td>igual al texto</td><td>Ciruela o vino</td><td>Para 2–4 palabras clave</td></tr>
+  <tr><td>Botones y etiquetas</td><td>Nunito Sans 700–800</td><td>15–16 px · 10 pt</td><td>Blanco / vino</td><td>Sin mayúsculas sostenidas</td></tr>
+  <tr><td>Notas y fechas</td><td>Nunito Sans 400</td><td>13–14 px · 8–9 pt</td><td>Ciruela suave</td><td>—</td></tr>
+  </table>
+  <ul style="font-size:9.3pt;margin-top:3mm"><li>Los títulos van siempre en <b>DM Serif Display regular</b> (nunca en negrita ni en mayúsculas sostenidas).</li>
+  <li>Las mayúsculas espaciadas solo aparecen en «GINECOLOGÍA», dentro del logo.</li>
+  <li>La letra manuscrita del nombre es parte del logo; <b>no es una tipografía</b> para usar en textos.</li></ul>
+  <div class="note"><b>Origen de las fuentes:</b> se eligieron por su gran parecido con la pieza original (comparadas lado a lado). Si la marca tiene fuentes oficiales definidas por su diseñador, esas tienen prioridad. Ambas son gratuitas (licencia SIL OFL) y están en Google Fonts; también suelen estar disponibles en Canva. En la carpeta <code>fuentes/</code> van en TTF (para Canva Pro, Word o Illustrator) y WOFF2 (para web), con el juego de caracteres latino.</div>
+  <div class="pg"><span>Manual de identidad visual · Dra. Karina Castillo · Ginecología</span><span>5 · Tipografía</span></div>
+</section>
+
+<!-- 6. COMPONENTES -->
+<section class="page">
+  <h2><span class="n">6</span>Componentes</h2><span class="rule"></span>
+  <p class="lead2">Piezas de interfaz usadas en la app, listas para reutilizar en web, presentaciones o documentos.</p>
+  <div class="comp"><div><div class="k">Botón principal</div><div class="d">Degradado botón, píldora, sombra. Una sola acción principal por pantalla.</div></div><div><span class="btn p">Agendar evaluación</span></div></div>
+  <div class="comp"><div><div class="k">Botón secundario</div><div class="d">Blanco con borde rosa y texto vino.</div></div><div><span class="btn s">Descargar PDF</span></div></div>
+  <div class="comp"><div><div class="k">Enlace</div><div class="d">Vino, subrayado.</div></div><div><span class="lnk">Ver en pantalla</span></div></div>
+  <div class="comp"><div><div class="k">Tarjeta</div><div class="d">Blanca, radio 22 px, borde y sombra suaves; franja rosa superior para destacar.</div></div><div class="card" style="border-top:1.4mm solid var(--color-rosa)"><b style="font-family:var(--fuente-titulo);font-size:14pt;font-weight:400;color:var(--color-ciruela)">¡Gracias por responder!</b><p style="font-size:9pt;margin:1mm 0 0">Contenido de la tarjeta.</p></div></div>
+  <div class="comp"><div><div class="k">Opciones de respuesta</div><div class="d">Cuadros redondeados; la elegida, con el degradado.</div></div><div class="opt"><span>0</span><span>1</span><span class="on">2</span><span>3</span><span>4</span></div></div>
+  <div class="comp"><div><div class="k">Campo de texto</div><div class="d">Borde rosa claro; al escribir, borde rosa y halo suave.</div></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm"><div class="field">Escriba aquí…</div><div class="field focus">34</div></div></div>
+  <div class="comp"><div><div class="k">Etiquetas</div><div class="d">Píldoras; la activa, blanca con borde rosa.</div></div><div><span class="pill">Bajo 0–29</span><span class="pill">Leve 30–39</span><span class="pill on">Alto 50–59</span></div></div>
+  <div class="comp"><div><div class="k">Texto destacado</div><div class="d">Fondo rosado muy claro y barra rosa a la izquierda.</div></div><div class="band">Su puntaje está en el rango alto. <b style="color:var(--color-rosa)">Este resultado no es un diagnóstico.</b></div></div>
+  <div class="comp"><div><div class="k">Aviso o error</div><div class="d">Para lo que falta corregir; nunca en rojo.</div></div><div class="err">Falta responder la pregunta 13.</div></div>
+  <div class="comp"><div><div class="k">Escala (termómetro)</div><div class="d">Escala de niveles, con marcador ciruela.</div></div><div><div class="gauge"><span style="flex:30;background:#f6d3e1"></span><span style="flex:10;background:#eea3c1"></span><span style="flex:10;background:#d23c72"></span><span style="flex:10;background:#ae2a60"></span><span style="flex:41;background:#700840"></span><i style="left:55%">55</i></div></div></div>
+  <div class="pg"><span>Manual de identidad visual · Dra. Karina Castillo · Ginecología</span><span>6 · Componentes</span></div>
+</section>
+
+<!-- 7. TONO DE VOZ -->
+<section class="page">
+  <h2><span class="n">7</span>Tono de voz</h2><span class="rule"></span>
+  <table><tr><th>Contexto</th><th>Trato</th><th>Ejemplo</th></tr>
+  <tr><td>Redes sociales y publicidad</td><td><b>Tú</b>, cercano</td><td>«Tu dolor merece ser entendido.» · «Agenda tu evaluación.»</td></tr>
+  <tr><td>Documentos clínicos, cuestionarios, informes</td><td><b>Usted</b>, respetuoso</td><td>«Imprima este informe y llévelo a su consulta.»</td></tr></table>
+  <h3>Principios</h3>
+  <ul style="font-size:9.6pt"><li><b>Validar:</b> el dolor es real y merece atención («El dolor es real y puede abordarse junto a su equipo de salud»).</li>
+  <li><b>Calmar, no alarmar:</b> palabras como «alto» en vez de «grave» o «extremo» al hablar con pacientes.</li>
+  <li><b>Ser honestos:</b> en resultados, aclarar siempre que <b>no es un diagnóstico</b>; nunca prometer resultados ni curas.</li>
+  <li><b>Ser breves:</b> frases cortas, una idea por frase, sin tecnicismos (o explicados en palabras simples).</li>
+  <li><b>Invitar sin presionar:</b> un llamado a la acción claro e igual para todas, como «Agendar evaluación».</li></ul>
+  <div class="cols" style="margin-top:4mm">
+    <div class="card do"><h4>Así sí</h4><ul style="font-size:9pt;margin:0"><li>«No normalices el dolor.»</li><li>«Su médica interpretará este resultado junto con el resto de su evaluación.»</li><li>«¿Desea una evaluación con la Dra. Karina Castillo?»</li></ul></div>
+    <div class="card dn"><h4>Así no</h4><ul style="font-size:9pt;margin:0"><li>«Su puntaje es grave: agende ya.»</li><li>«Elimina tu dolor para siempre.»</li><li>«Tienes sensibilización central.»</li></ul></div>
+  </div>
+  <div class="note"><b>Publicidad médica:</b> evite testimonios de pacientes y promesas de resultados. Revise las normas del Colegio Médico de Chile sobre publicidad antes de campañas.</div>
+  <div class="pg"><span>Manual de identidad visual · Dra. Karina Castillo · Ginecología</span><span>7 · Tono de voz</span></div>
+</section>
+
+<!-- 8. APLICACIONES Y ARCHIVOS -->
+<section class="page">
+  <h2><span class="n">8</span>Aplicaciones de referencia</h2><span class="rule"></span>
+  <table><tr><th>Pieza</th><th>Formato</th><th>Cómo se aplicó</th></tr>
+  <tr><td><b>App del cuestionario</b></td><td>Web móvil, ancho máx. 820 px</td><td>Fondo degradado rosa; logo arriba a la izquierda (268 px); hojas en la esquina; título DM Serif ciruela + frase de marca; contenido en tarjetas blancas; un botón principal con degradado.</td></tr>
+  <tr><td><b>Informe PDF</b></td><td>A4 · márgenes 16 mm</td><td>Logo de 60 mm arriba a la izquierda; código y fecha a la derecha; título DM Serif 21 pt; texto Nunito 10 pt; cuadro de puntaje rosa niebla con radio 4 mm; tablas con encabezado <code>#FBE6EF</code> y líneas <code>#F2CFDF</code>; pie de 7 pt con créditos y número de página.</td></tr>
+  <tr><td><b>Instructivo impreso</b></td><td>A4 · márgenes 11–14 mm</td><td>Fondo degradado; logo de 72 mm; QR <b>negro sobre blanco</b> (mínimo 2,5 cm) dentro de una tarjeta; pasos numerados con círculos en degradado.</td></tr>
+  <tr><td><b>Ícono de la app</b></td><td>192 y 512 px</td><td>Monograma KC al 58 % de alto, centrado, sobre degradado rosa.</td></tr>
+  <tr><td><b>Redes (sugerido)</b></td><td>Historia 1080×1920 · post 1080×1350</td><td>Mismo esquema de la pieza original: logo arriba, título grande en dos colores, foto a un costado, botón en píldora y pilares al pie.</td></tr></table>
+  <h3>Archivos incluidos en esta carpeta</h3>
+  <div class="tree">marca/
+├── manual-de-marca.html / .pdf   este manual
+├── logo/
+│   ├── logo-kc-transparente.png    logo principal, fondo transparente
+│   ├── logo-kc-fondo-blanco.png    con área de protección
+│   ├── logo-kc-fondo-rosa.png      con área de protección
+│   ├── monograma-kc-transparente.png
+│   └── icono-app-512.png
+├── graficos/hojas-lavanda.svg / .png
+├── fuentes/                        DM Serif Display y Nunito Sans (TTF y WOFF2) + licencias
+└── tokens/
+    ├── tokens.css                  variables para web (colores, degradados, fuentes, radios, sombras)
+    └── tokens.json                 para Figma (Tokens Studio) u otras herramientas</div>
+  <h3>Pendiente de confirmar con quien diseñó la marca</h3>
+  <ul style="font-size:9.3pt"><li>Logo original vectorial y versión en negativo.</li><li>Tipografías oficiales, si existen.</li><li>Colores oficiales (y equivalentes Pantone, si los hay).</li><li>Fotografías oficiales en alta resolución.</li></ul>
+  <div class="pg"><span>Manual de identidad visual · Dra. Karina Castillo · Ginecología</span><span>8 · Aplicaciones y archivos</span></div>
+</section>
+</body></html>

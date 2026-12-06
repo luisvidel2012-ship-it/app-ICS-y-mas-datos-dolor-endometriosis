@@ -1,0 +1,45 @@
+/* Tokens de marca · Dra. Karina Castillo · Ginecología
+   Generado a partir de la app del Inventario de Sensibilización Central. */
+:root {
+  --color-ciruela: #381048;  /* Ciruela: Títulos principales. Origen: «Tu dolor». */
+  --color-texto: #401048;  /* Ciruela texto: Texto de lectura. */
+  --color-rosa: #d23c72;  /* Rosa: Frase destacada, acentos, bordes activos. Origen: «merece ser». */
+  --color-rosa-profundo: #ae2a60;  /* Rosa profundo: Cifras destacadas, final del degradado. Origen: «entendido». */
+  --color-vino: #980848;  /* Vino: Palabras clave y enlaces. Origen: «evaluación adecuada». */
+  --color-petroleo: #103848;  /* Petróleo: Nombre «Dra. Karina Castillo» y la K del logo. */
+  --color-salvia: #78a8a0;  /* Salvia: La C del logo. */
+  --color-rosa-logo: #de5a8e;  /* Rosa logo: Barra rosa del logo, íconos. */
+  --color-gineco: #700840;  /* Vino oscuro: «GINECOLOGÍA» en el logo. */
+  --color-lavanda: #a05b97;  /* Lavanda: Íconos secundarios y hojas. */
+  --color-fondo-1: #fce4ec;  /* Rosa niebla: Fondo principal (parte superior). */
+  --color-fondo-2: #facedf;  /* Rosa pétalo: Fondo principal (parte inferior). */
+  --color-borde: #f2cfdf;  /* Borde: Bordes de tarjetas y separadores. */
+  --color-texto-suave: #6e4a6c;  /* Ciruela suave: Textos secundarios, notas, fechas. */
+  --color-blanco: #ffffff;  /* Blanco: Tarjetas sobre el fondo rosa. */
+  --color-nivel-1: #f6d3e1;  /* Nivel 1: Bajo. */
+  --color-nivel-2: #eea3c1;  /* Nivel 2: Leve. */
+  --color-nivel-3: #d23c72;  /* Nivel 3: Moderado. */
+  --color-nivel-4: #ae2a60;  /* Nivel 4: Alto. */
+  --color-nivel-5: #700840;  /* Nivel 5: Muy alto. */
+  --gradiente-boton: linear-gradient(105deg, #5a1c5c 0%, #7e2363 38%, #c43a74 76%, #e2508a 100%);
+  --gradiente-fondo: linear-gradient(180deg, #fce4ec 0%, #fbd9e6 55%, #facedf 100%);
+  --gradiente-frase: linear-gradient(175deg, #d23c72 0%, #c63c6c 45%, #ae2a60 100%);
+  --gradiente-linea: linear-gradient(90deg, #e889ad, #f4c2d6);
+  --fuente-titulo: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --fuente-texto: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radio-tarjeta: 22px;
+  --radio-panel: 16px;
+  --radio-campo: 14px;
+  --radio-pequeno: 10px;
+  --radio-pildora: 999px;
+  --sombra-tarjeta: 0 8px 28px rgba(122, 28, 84, .07);
+  --sombra-tarjeta-destacada: 0 8px 28px rgba(122, 28, 84, .10);
+  --sombra-boton: 0 10px 24px rgba(122, 28, 84, .28);
+  --sombra-foco: 0 0 0 4px rgba(210, 60, 114, .15);
+}
+
+/* Fuentes: copie la carpeta fuentes/ junto a este archivo */
+@font-face { font-family: "DM Serif Display"; src: url(../fuentes/dm-serif-display-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito Sans"; src: url(../fuentes/nunito-sans-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Nunito Sans"; src: url(../fuentes/nunito-sans-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Nunito Sans"; src: url(../fuentes/nunito-sans-800.woff2) format("woff2"); font-weight: 800; font-display: swap; }
